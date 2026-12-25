@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://cdn.simplecss.org/simple.min.css" />
+    <link rel="stylesheet" href="/style.css" />
+    <title>{% if page.title and page.url != "/" %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
+    <meta
+      name="description"
+      content="{{ page.description | default: site.description | escape }}"
+    />
+  </head>
+  <body>
+    <header>
+      <h1>Rakama Website</h1>
+      <nav>
+        <a href="/"{% if page.url == "/" %} class="active"{% endif %}>Home</a>
+        <a href="/about">About</a>
+        <a href="/blog/"{% if page.url contains "/blog" %} class="active"{% endif %}>Blog</a>
+        <a href="/notes">Notes</a>
+        <a href="/guestbook">Guestbook</a>
+        <a href="/contact">Contact</a>
+      </nav>
+    </header>
+    <main>
+      {{ content }}
+    </main>
+    <footer>
+      <p>&copy; {{ site.time | date: "%Y" }} Rakama &bull; Dibuat dengan Simple.css</p>
+    </footer>
+  </body>
+</html>

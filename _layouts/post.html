@@ -1,0 +1,12 @@
+---
+layout: default
+---
+<article>
+  <h1>{{ page.title }}</h1>
+  <p><time datetime="{{ page.date | date_to_xmlschema }}">{% include tanggal.html date=page.date %}</time></p>
+  {{ content }}
+  {% if page.tags and page.tags.size > 0 %}
+  <p>Tag: {{ page.tags | join: ", " }}</p>
+  {% endif %}
+</article>
+<p><a href="/blog/">&larr; Semua tulisan</a></p>

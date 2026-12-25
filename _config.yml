@@ -1,0 +1,20 @@
+title: Rakama Website
+description: "Website pribadi Rakama: tentang, blog, catatan, dan kontak."
+url: "https://rakama.my.id"
+lang: id
+timezone: Asia/Jakarta
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      permalink: /blog/:year/:month/:day/:title/
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor

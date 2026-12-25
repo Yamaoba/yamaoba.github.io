@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms/schema/sveltia-cms.json
+backend:
+  name: github
+  repo: Yamaoba/yamaoba.github.io
+  branch: main
+
+site_url: https://rakama.my.id
+display_url: https://rakama.my.id
+
+media_folder: assets/images
+public_folder: /assets/images
+
+collections:
+  - name: posts
+    label: Diary
+    label_singular: Tulisan
+    folder: _posts
+    slug: "{{date | date('YYYY-MM-DD')}}-{{slug}}"
+    create: true
+    fields:
+      - { name: layout, label: Layout, widget: hidden, default: post }
+      - { name: title, label: Judul }
+      - { name: date, label: Tanggal, widget: datetime, default: "{{now}}" }
+      - { name: description, label: Deskripsi, widget: text, required: false, hint: "Ringkasan singkat untuk daftar blog. Boleh dikosongkan." }
+      - { name: tags, label: Tag, widget: list, required: false }
+      - { name: body, label: Isi, widget: markdown }

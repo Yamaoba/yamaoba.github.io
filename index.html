@@ -1,40 +1,27 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="https://cdn.simplecss.org/simple.min.css" />
-    <link rel="stylesheet" href="style.css" />
-    <title>Rakama Website</title>
-    <meta
-      name="description"
-      content="Website pribadi Rakama: tentang, blog, catatan, dan kontak."
-    />
-  </head>
-  <body>
-    <header>
-      <h1>Rakama Website</h1>
-      <nav>
-        <a href="/">Home</a>
-        <a href="/about">About</a>
-        <a href="/blog">Blog</a>
-        <a href="/notes">Notes</a>
-        <a href="/guestbook">Guestbook</a>
-        <a href="/contact">Contact</a>
-      </nav>
-    </header>
-    <main class="hero">
-      <img src="https://picsum.photos/200" alt="" />
-      <h1>Hola Amigos!</h1>
-    </main>
-    <p>
-      Lorem ipsum dolor sit amet consectetur adipisicing elit. Error, nobis!
-      Voluptates id esse dolorum aliquam autem harum distinctio maiores. Nobis
-      nostrum provident, magnam minus dignissimos ut eum deleniti. Tenetur,
-      sunt.
-    </p>
-    <footer>
-      <p>&copy; 2026 Rakama &bull; Dibuat dengan Simple.css</p>
-    </footer>
-  </body>
-</html>
+---
+layout: default
+---
+<section class="hero">
+  <img src="https://picsum.photos/200" alt="" />
+  <h1>Hola Amigos!</h1>
+</section>
+<p>
+  Lorem ipsum dolor sit amet consectetur adipisicing elit. Error, nobis!
+  Voluptates id esse dolorum aliquam autem harum distinctio maiores. Nobis
+  nostrum provident, magnam minus dignissimos ut eum deleniti. Tenetur,
+  sunt.
+</p>
+<h2>Tulisan terbaru</h2>
+{% if site.posts.size > 0 %}
+<ul>
+  {% for post in site.posts limit: 5 %}
+  <li>
+    <a href="{{ post.url }}">{{ post.title }}</a>
+    &mdash; <time datetime="{{ post.date | date_to_xmlschema }}">{% include tanggal.html date=post.date %}</time>
+  </li>
+  {% endfor %}
+</ul>
+<p><a href="/blog/">Semua tulisan &rarr;</a></p>
+{% else %}
+<p>Belum ada tulisan.</p>
+{% endif %}

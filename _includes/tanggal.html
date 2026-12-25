@@ -1,0 +1,1 @@
+{% assign bulan = "Januari,Februari,Maret,April,Mei,Juni,Juli,Agustus,September,Oktober,November,Desember" | split: "," %}{% assign indeks = include.date | date: "%m" | minus: 1 %}{{ include.date | date: "%d" }} {{ bulan[indeks] }} {{ include.date | date: "%Y" }}
