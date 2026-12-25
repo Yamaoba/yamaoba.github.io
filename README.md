@@ -8,7 +8,7 @@ Buka [rakama.my.id/admin/](https://rakama.my.id/admin/) dan masuk dengan tombol 
 
 Koleksi di CMS:
 
-- **Diary**: tulisan di `_posts/` dengan nama `YYYY-MM-DD-judul.md`, tampil di `/blog/`.
+- **Blog**: tulisan diary di `_posts/` dengan nama `YYYY-MM-DD-judul.md`, tampil di `/blog/`.
 - **Notes**: catatan singkat di `_notes/`, tampil di `/notes/`.
 - **Halaman**: isi halaman About (`about.md`) dan Contact (`contact.md`).
 

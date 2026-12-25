@@ -13,7 +13,7 @@ public_folder: /assets/images
 
 collections:
   - name: posts
-    label: Diary
+    label: Blog
     label_singular: Tulisan
     folder: _posts
     slug: "{{date | date('YYYY-MM-DD')}}-{{slug}}"
