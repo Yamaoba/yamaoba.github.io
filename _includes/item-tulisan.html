@@ -1,0 +1,5 @@
+<li>
+  <a href="{{ include.item.url }}">{{ include.item.title }}</a>
+  <time datetime="{{ include.item.date | date_to_xmlschema }}">{% include tanggal.html date=include.item.date %}</time>
+  {% if include.item.description %}<p>{{ include.item.description }}</p>{% endif %}
+</li>

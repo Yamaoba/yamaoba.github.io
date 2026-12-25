@@ -15,12 +15,11 @@
     <header>
       <h1>Rakama Website</h1>
       <nav>
-        <a href="/"{% if page.url == "/" %} class="active"{% endif %}>Home</a>
-        <a href="/about">About</a>
-        <a href="/blog/"{% if page.url contains "/blog" %} class="active"{% endif %}>Blog</a>
-        <a href="/notes">Notes</a>
-        <a href="/guestbook">Guestbook</a>
-        <a href="/contact">Contact</a>
+        <a href="/"{% if page.url == "/" %} class="active" aria-current="page"{% endif %}>Home</a>
+        <a href="/about/"{% if page.url == "/about/" %} class="active" aria-current="page"{% endif %}>About</a>
+        <a href="/blog/"{% if page.url contains "/blog" %} class="active" aria-current="page"{% endif %}>Blog</a>
+        <a href="/notes/"{% if page.url contains "/notes" %} class="active" aria-current="page"{% endif %}>Notes</a>
+        <a href="/contact/"{% if page.url == "/contact/" %} class="active" aria-current="page"{% endif %}>Contact</a>
       </nav>
     </header>
     <main>

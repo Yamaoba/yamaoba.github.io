@@ -4,6 +4,11 @@ url: "https://rakama.my.id"
 lang: id
 timezone: Asia/Jakarta
 
+collections:
+  notes:
+    output: true
+    permalink: /notes/:title/
+
 defaults:
   - scope:
       path: ""
@@ -11,6 +16,11 @@ defaults:
     values:
       layout: post
       permalink: /blog/:year/:month/:day/:title/
+  - scope:
+      path: ""
+      type: notes
+    values:
+      layout: note
 
 exclude:
   - README.md

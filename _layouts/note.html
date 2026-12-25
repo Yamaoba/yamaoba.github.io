@@ -1,0 +1,9 @@
+---
+layout: default
+---
+<article>
+  <h1>{{ page.title }}</h1>
+  <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{% include tanggal.html date=page.date %}</time></p>
+  {{ content }}
+</article>
+<p><a href="/notes/">&larr; Semua catatan</a></p>

@@ -1,17 +1,14 @@
 ---
 layout: default
 title: Blog
+description: Diary dan tulisan Rakama.
 permalink: /blog/
 ---
 <h1>Blog</h1>
 {% if site.posts.size > 0 %}
-<ul>
+<ul class="daftar">
   {% for post in site.posts %}
-  <li>
-    <a href="{{ post.url }}">{{ post.title }}</a>
-    &mdash; <time datetime="{{ post.date | date_to_xmlschema }}">{% include tanggal.html date=post.date %}</time>
-    {% if post.description %}<br />{{ post.description }}{% endif %}
-  </li>
+  {% include item-tulisan.html item=post %}
   {% endfor %}
 </ul>
 {% else %}

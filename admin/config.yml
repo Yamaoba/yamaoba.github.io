@@ -24,3 +24,38 @@ collections:
       - { name: description, label: Deskripsi, widget: text, required: false, hint: "Ringkasan singkat untuk daftar blog. Boleh dikosongkan." }
       - { name: tags, label: Tag, widget: list, required: false }
       - { name: body, label: Isi, widget: markdown }
+
+  - name: notes
+    label: Notes
+    label_singular: Catatan
+    folder: _notes
+    slug: "{{slug}}"
+    create: true
+    fields:
+      - { name: layout, label: Layout, widget: hidden, default: note }
+      - { name: title, label: Judul }
+      - { name: date, label: Tanggal, widget: datetime, default: "{{now}}" }
+      - { name: description, label: Deskripsi, widget: text, required: false, hint: "Ringkasan singkat untuk daftar notes. Boleh dikosongkan." }
+      - { name: body, label: Isi, widget: markdown }
+
+  - name: pages
+    label: Halaman
+    files:
+      - name: about
+        label: About
+        file: about.md
+        fields:
+          - { name: layout, label: Layout, widget: hidden, default: page }
+          - { name: title, label: Judul }
+          - { name: description, label: Deskripsi, widget: text, required: false }
+          - { name: permalink, label: Permalink, widget: hidden, default: /about/ }
+          - { name: body, label: Isi, widget: markdown }
+      - name: contact
+        label: Contact
+        file: contact.md
+        fields:
+          - { name: layout, label: Layout, widget: hidden, default: page }
+          - { name: title, label: Judul }
+          - { name: description, label: Deskripsi, widget: text, required: false }
+          - { name: permalink, label: Permalink, widget: hidden, default: /contact/ }
+          - { name: body, label: Isi, widget: markdown }
