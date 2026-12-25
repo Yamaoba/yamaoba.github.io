@@ -3,6 +3,7 @@ backend:
   name: github
   repo: Yamaoba/yamaoba.github.io
   branch: main
+  auth_methods: [token]
 
 site_url: https://rakama.my.id
 display_url: https://rakama.my.id
