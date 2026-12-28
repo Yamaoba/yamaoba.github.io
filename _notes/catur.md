@@ -1,7 +1,7 @@
 ---
 layout: note
 title: Catur
-date: 2026-12-28T21:18:00
+date: 2026-12-28T21:18:00+07:00
 description: Hidup memang brengsek.
 ---
 

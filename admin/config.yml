@@ -21,7 +21,7 @@ collections:
     fields:
       - { name: layout, label: Layout, widget: hidden, default: post }
       - { name: title, label: Judul }
-      - { name: date, label: Tanggal, widget: datetime, default: "{{now}}" }
+      - { name: date, label: Tanggal, widget: datetime, default: "{{now}}", input_timezone: Asia/Jakarta, format: "YYYY-MM-DDTHH:mm:ssZ" }
       - { name: description, label: Deskripsi, widget: text, required: false, hint: "Ringkasan singkat untuk daftar blog. Boleh dikosongkan." }
       - { name: tags, label: Tag, widget: list, required: false }
       - { name: body, label: Isi, widget: markdown }
@@ -35,7 +35,7 @@ collections:
     fields:
       - { name: layout, label: Layout, widget: hidden, default: note }
       - { name: title, label: Judul }
-      - { name: date, label: Tanggal, widget: datetime, default: "{{now}}" }
+      - { name: date, label: Tanggal, widget: datetime, default: "{{now}}", input_timezone: Asia/Jakarta, format: "YYYY-MM-DDTHH:mm:ssZ" }
       - { name: description, label: Deskripsi, widget: text, required: false, hint: "Ringkasan singkat untuk daftar notes. Boleh dikosongkan." }
       - { name: body, label: Isi, widget: markdown }
 

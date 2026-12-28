@@ -3,6 +3,7 @@ description: "Website pribadi Rakama: tentang, blog, catatan, dan kontak."
 url: "https://rakama.my.id"
 lang: id
 timezone: Asia/Jakarta
+future: true
 
 collections:
   notes:
